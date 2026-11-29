@@ -12,7 +12,7 @@ correções de segurança.
 Envie o relato de forma privada por um dos canais abaixo:
 
 1. **GitHub Security Advisories (preferencial):** https://github.com/brunoflma/claude-session-linker/security/advisories/new
-2. **E-mail:** ferreira.brunomatos@gmail.com
+2. **E-mail:** suporte@lexoperandi.com.br
 
 Inclua, sempre que possível:
 - Descrição clara do problema e do impacto potencial;

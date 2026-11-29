@@ -37,7 +37,7 @@ resposta a qualquer caso de comportamento inaceitável.
 ## Aplicação
 
 Casos de comportamento abusivo, assédio ou inaceitável podem ser reportados aos
-mantenedores pelo e-mail **ferreira.brunomatos@gmail.com**. Todas as denúncias
+mantenedores pelo e-mail **suporte@lexoperandi.com.br**. Todas as denúncias
 serão analisadas e tratadas com confidencialidade.
 
 ## Atribuição
