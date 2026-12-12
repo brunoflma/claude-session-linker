@@ -1,0 +1,13 @@
+{
+  "projeto": "claude-session-linker",
+  "futuro": "lexoperandi.com.br",
+  "suporte": "suporte@lexoperandi.com.br",
+  "atual": "bfldevlabs.studio",
+  "testesDeRejeicao": [],
+  "contatos": [
+    "SECURITY.md",
+    "CODE_OF_CONDUCT.md"
+  ],
+  "produtos": {},
+  "limites": {}
+}
